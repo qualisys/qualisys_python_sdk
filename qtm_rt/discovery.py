@@ -18,7 +18,7 @@ QRTDiscoveryBasePort = struct.Struct(">H")
 
 QRTDiscoveryResponse = namedtuple("QRTDiscoveryResponse", "info host port")
 
-class QRTDiscoveryProtocol:
+class QRTDiscoveryProtocol(asyncio.DatagramProtocol):
     """ Oqus/Miqus/Arqus discovery protocol implementation"""
 
     def __init__(self, receiver=None):
