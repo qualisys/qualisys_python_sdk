@@ -1,7 +1,7 @@
 Welcome to Qualisys SDK for Python's documentation!
 ===================================================
 
-This document describes the Qualisys SDK for Python version 3.0.2
+This document describes the Qualisys SDK for Python version |release|
 
 **NOTE:** Major versions introduces breaking changes. :ref:`More info...<deprecated_version>`
 
@@ -18,7 +18,7 @@ This document describes the Qualisys SDK for Python version 3.0.2
 Installation:
 -------------
 
-This package is a pure python package and requires at least Python 3.5.3, the easiest way to install it is:
+This package is a pure python package and requires at least Python 3.10, the easiest way to install it is:
 
 .. code-block:: console
 
